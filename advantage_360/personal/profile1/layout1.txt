@@ -1,0 +1,53 @@
+* Kinesis Advantage360 SmartSet Configuration
+* Profile 1 - Developer & Hyprland Base
+
+<base>
+* --- Hyprland Modifier Placements (Left Thumb Cluster) ---
+* Mapping Left Super (Windows key) to the left thumb cluster for Hyprland mainMod control.
+[lalt]>[lwin]
+* Mapping Left Control to the inner left thumb cluster for rapid Neovim chords.
+[lctr]>[lctr]
+* Remapping Backspace and Space for optimal primary thumb usage.
+[bspc]>[bspc]
+[spc]>[spc]
+
+* --- Modifier Placements (Right Thumb Cluster) ---
+* Mapping Right Super to the right thumb cluster for ambidextrous Hyprland control.
+[rwin]>[rwin]
+* Mapping Right Alt for specific Linux application toggles.
+[rctr]>[ralt]
+[ent]>[ent]
+
+* --- Directional Arrow Optimization ---
+* Move the physical arrow keys from the bottom row to a more intuitive spatial cluster.
+[up]>[up]
+[down]>[down]
+[left]>[left]
+[rght]>[rght]
+
+<keypad>
+* --- Enhanced Navigation Cluster (Left Hand Home Row) ---
+* Replicating Vim motions on the left hand for cursor movement in non-Vim applications.
+[a]>[left]
+[s]>[down]
+[d]>[up]
+[f]>[rght]
+
+* --- Programmer's Symbol Macros (Right Hand) ---
+* Outputting shifted characters without pressing shift
+{u}>{-lshf}{9}{+lshf}
+{i}>{-lshf}{0}{+lshf}
+{o}>{-lshf}{obrk}{+lshf}
+{p}>{-lshf}{cbrk}{+lshf}
+
+<function1>
+* --- Media and System Controls ---
+* Integrating volume and playback controls onto the arrow cluster.
+[up]>[vol+]
+[down]>[vol-]
+[left]>[mute]
+[rght]>[play]
+
+* --- Hyprland System Management Macros ---
+* A maximum-speed macro mapped to Hotkey 1 to instantly launch the terminal emulator.
+{hk1}>{s9}{-lwin}{ent}{+lwin}

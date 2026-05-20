@@ -1,0 +1,20 @@
+* Kinesis Advantage360 SmartSet Configuration
+* Profile 2 - Persistent Mouse Mode
+
+<base>
+* --- Left Hand: Mouse Clicks ---
+[f]>[lmou]
+[d]>[rmou]
+[s]>[mmou]
+
+* --- Right Hand: Mouse Movement (Vim-style) ---
+[i]>[mouu]
+[j]>[moul]
+[k]>[moud]
+[l]>[mour]
+
+* --- Right Hand: Scrolling ---
+[u]>[sumo]
+[o]>[sdmo]
+
+* All other keys behave normally (QWERTY default).
